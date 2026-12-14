@@ -56,7 +56,7 @@ The project generates:
 - House price predictions.
 - Feature coefficients.
 -
-  <img width="712" height="418" alt="Screenshot 2026-12-14 225052" src="https://github.com/user-attachments/assets/eb8f7916-4ccd-4240-8b14-ec8e85b20124" 
+  <img width="712" height="418" alt="Screenshot 2026-12-14 225052" src="https://github.com/user-attachments/assets/eb8f7916-4ccd-4240-8b14-ec8e85b20124" />
      <img width="755" height="425" alt="Screenshot 2026-12-14 225105" src="https://github.com/user-attachments/assets/43772ddc-6e37-4886-83e9-a274d206f0a3" />
 
 
